@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matthew Loayza | Portafolio Profesional</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+<div class="luz-top"></div>
+
+<!-- =========================
+        HEADER
+========================= -->
+<header>
+
+    <div class="logo">
+        <i class="fa-solid fa-code"></i>
+        <h2>Matthew Dev</h2>
+    </div>
+
+    <nav>
+        <ul class="menu">
+
+            <li>
+                <a href="#inicio">Inicio</a>
+            </li>
+
+            <li>
+                <a href="#sobre">Sobre mí</a>
+            </li>
+
+            <li>
+                <a href="#objetivos">Objetivos</a>
+            </li>
+
+            <li>
+                <a href="#lenguajes">Lenguajes</a>
+            </li>
+
+            <li>
+                <a href="#habilidades">Habilidades</a>
+            </li>
+
+            <!-- DROPDOWN PROYECTOS -->
+            <li class="dropdown-proyectos">
+
+                <a class="menu-proyectos"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown">
+                    Proyectos
+                    <i class="fa-solid fa-sort-down"></i>
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-dark">
+
+                    <li>
+
+                        <a class="dropdown-item"
+                        href="#proyectos"
+                        onclick="location.href='#proyectos'"
+                        data-bs-target="#carouselProjects"
+                        data-bs-slide-to="0">
+
+                            <i class="fa-solid fa-film"></i>
+                            Venta de Entradas
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a class="dropdown-item"
+                        href="#proyectos"
+                        onclick="location.href='#proyectos'"
+                        data-bs-target="#carouselProjects"
+                        data-bs-slide-to="1">
+
+                            <i class="fa-solid fa-globe"></i>
+                            Portafolio Web
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a class="dropdown-item"
+                        href="#proyectos"
+                        onclick="location.href='#proyectos'"
+                        data-bs-target="#carouselProjects"
+                        data-bs-slide-to="2">
+
+                            <i class="fa-solid fa-building"></i>
+                            Sistema de Impuestos
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </li>
+
+            <li>
+                <a href="#contacto">Contacto</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+
+<!-- =========================
+        HERO
+========================= -->
+<section id="inicio" class="hero">
+
+    <div class="hero-texto">
+
+        <h1 class="tituloInicio">
+        
+            Matthew Loayza Acosta
+        </h1>
+
+        <h3>Ingeniería de Software</h3>
+
+        <p>
+            Desarrollo software, páginas web y soluciones tecnológicas modernas enfocadas en resolver problemas reales.
+        </p>
+
+        <div class="hero-botones">
+
+            <a href="#proyectos" class="boton">
+                Ver Proyectos
+            </a>
+
+            <a href="#contacto" class="btn-secundario">
+                Contactarme
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-imagen">
+        <img src="multimedia/perfilFoto.jpeg" alt="Perfil">
+    </div>
+
+</section>
+
+<!-- =========================
+        SOBRE MI
+========================= -->
+<section id="sobre" class="contenedor seccion" data-aos="fade-right">
+
+    <h2 class="titulo">
+        <i class="fa-solid fa-book-atlas"></i>
+        Sobre mí
+    </h2>
+
+    <div class="tarjeta perfil">
+
+        <p>
+            Soy estudiante de Ingeniería de Software apasionado por el desarrollo de software, videojuegos y ciberseguridad.
+        </p>
+
+        <p>
+            Me especializo en la creación de soluciones prácticas mediante Java, C++, HTML y CSS.
+        </p>
+
+        <p>
+            Mi objetivo es convertirme en un profesional capaz de desarrollar sistemas eficientes y experiencias digitales modernas.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        ESTADISTICAS
+========================= -->
+<section class="estadisticas contenedor" data-aos="fade-up">
+
+    <div class="stat tarjeta">
+
+        <i class="fa-solid fa-laptop-code"></i>
+
+        <div class="stat-numero">
+            <h2>5+</h2>
+        </div>
+
+        <p>Proyectos Académicos</p>
+
+    </div>
+
+    <div class="stat tarjeta">
+
+        <i class="fa-solid fa-code"></i>
+
+        <div class="stat-numero">
+            <h2>3+</h2>
+        </div>
+
+        <p>Tecnologías Utilizadas</p>
+
+    </div>
+
+    <div class="stat tarjeta">
+
+        <i class="fa-solid fa-user-graduate"></i>
+
+        <div class="stat-numero">
+            <h2>5°</h2>
+        </div>
+
+        <p>Ciclo Universitario</p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        OBJETIVOS Y METAS
+========================= -->
+<section id="objetivos" class="contenedor seccion" data-aos="fade-up">
+
+    <h2 class="titulo">
+        <i class="fa-solid fa-rocket"></i>
+        Objetivos y Metas
+    </h2>
+
+    <div class="objetivos-grid">
+
+        <!-- OBJETIVO -->
+        <div class="objetivo-card tarjeta">
+
+            <div class="objetivo-icono">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <h3>Objetivo Profesional</h3>
+
+            <p>
+                Especializarme en el desarrollo de software,
+                ciberseguridad y tecnologías modernas para
+                crear soluciones innovadoras y eficientes.
+            </p>
+
+        </div>
+
+        <!-- META 1 -->
+        <div class="objetivo-card tarjeta">
+
+            <div class="objetivo-icono">
+                <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <h3>Desarrollo Tecnológico</h3>
+
+            <p>
+                Fortalecer constantemente mis habilidades en
+                programación, diseño web y desarrollo de sistemas.
+            </p>
+
+        </div>
+
+        <!-- META 2 -->
+        <div class="objetivo-card tarjeta">
+
+            <div class="objetivo-icono">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <h3>Ciberseguridad</h3>
+
+            <p>
+                Aprender técnicas y herramientas relacionadas
+                con seguridad informática y protección de sistemas.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+    HABILIDADES BLANDAS
+========================= -->
+<section id="habilidades" class="contenedor seccion">
+
+    <h2 class="titulo" data-aos="fade-right">
+        <i class="fa-solid fa-brain"></i>
+        Habilidades Blandas
+    </h2>
+
+    <div class="grid-habilidades-blandas" data-aos="zoom-in">
+
+        <!-- HABILIDAD 1 -->
+        <div class="habilidad-blanda tarjeta">
+
+            <div class="icono-soft">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h3>Trabajo en Equipo</h3>
+
+            <p>
+                Capacidad para colaborar de manera eficiente
+                en proyectos académicos y tecnológicos.
+            </p>
+
+        </div>
+
+        <!-- HABILIDAD 2 -->
+        <div class="habilidad-blanda tarjeta">
+
+            <div class="icono-soft">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+            <h3>Resolución de Problemas</h3>
+
+            <p>
+                Análisis lógico para encontrar soluciones
+                prácticas y eficientes en sistemas.
+            </p>
+
+        </div>
+
+        <!-- HABILIDAD 3 -->
+        <div class="habilidad-blanda tarjeta">
+
+            <div class="icono-soft">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <h3>Comunicación</h3>
+
+            <p>
+                Facilidad para explicar ideas técnicas
+                y trabajar en coordinación con otros.
+            </p>
+
+        </div>
+
+        <!-- HABILIDAD 4 -->
+        <div class="habilidad-blanda tarjeta">
+
+            <div class="icono-soft">
+                <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <h3>Adaptabilidad</h3>
+
+            <p>
+                Aprendizaje constante frente a nuevas
+                tecnologías y metodologías de desarrollo.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        LENGUAJES
+========================= -->
+<section id="lenguajes" class="contenedor seccion">
+
+    <h2 class="titulo" data-aos="fade-right">
+        <i class="fa-solid fa-code"></i>
+        Lenguajes
+    </h2>
+
+    <div class="grid-lenguajes" data-aos="zoom-in">
+
+        <div class="lenguaje tarjeta">
+
+            <h3 class="titulo-lenguaje">
+                Java
+            </h3>
+
+            <i class="fa-brands fa-java"></i>
+
+            <p>
+                Desarrollo de sistemas académicos y lógica orientada a objetos.
+            </p>
+
+        </div>
+
+        <div class="lenguaje tarjeta">
+
+            <h3 class="titulo-lenguaje">
+                C++
+            </h3>
+
+            <i class="fa-solid fa-code"></i>
+
+            <p>
+                Algoritmos, estructuras de datos y programación competitiva.
+            </p>
+
+        </div>
+
+        <div class="lenguaje tarjeta">
+
+            <h3 class="titulo-lenguaje">
+                HTML & CSS
+            </h3>
+
+            <i class="fa-brands fa-html5"></i>
+
+            <p>
+                Desarrollo de interfaces modernas y responsive.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        PROYECTOS
+========================= -->
+<section id="proyectos" class="contenedor seccion">
+
+    <h2 class="titulo">
+        <i class="fa-solid fa-diagram-project"></i>
+        Proyectos
+    </h2>
+
+    <div id="carouselProjects"
+    class="carousel slide"
+    data-bs-ride="carousel"
+    data-aos="flip-up">
+
+        <div class="carousel-indicators">
+
+            <button type="button"
+            data-bs-target="#carouselProjects"
+            data-bs-slide-to="0"
+            class="active"></button>
+
+            <button type="button"
+            data-bs-target="#carouselProjects"
+            data-bs-slide-to="1"></button>
+
+            <button type="button"
+            data-bs-target="#carouselProjects"
+            data-bs-slide-to="2"></button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- PROYECTO 1 -->
+            <div class="carousel-item active">
+
+                <div class="proyecto tarjeta">
+
+                    <div class="proyecto-imagen">
+                        <img src="multimedia/CineLogo.png" alt="Proyecto">
+                    </div>
+
+                    <div id="cine" class="proyecto-texto">
+
+                        <h3>Venta de Entradas</h3>
+
+                        <p>
+                            Sistema en Java para gestión de entradas de cine.
+                        </p>
+
+                        <button
+                        class="boton boton-detalles"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalCine">
+
+                            Ver detalles
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROYECTO 2 -->
+            <div class="carousel-item">
+
+                <div class="proyecto tarjeta">
+
+                    <div class="proyecto-imagen">
+                        <img src="multimedia/PortafolioLogo.png" alt="Proyecto">
+                    </div>
+
+                    <div id="portafolio" class="proyecto-texto">
+
+                        <h3>Portafolio Web</h3>
+
+                        <p>
+                            Página responsive moderna desarrollada con HTML y CSS.
+                        </p>
+
+                        <button
+                        class="boton boton-detalles"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalPortafolio">
+
+                            Ver detalles
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PROYECTO 3 -->
+            <div class="carousel-item">
+
+                <div class="proyecto tarjeta">
+
+                    <div class="proyecto-imagen">
+                        <img src="multimedia/Sistema_impuestosLogo.png" alt="Proyecto">
+                    </div>
+
+                    <div class="proyecto-texto">
+
+                        <h3>Sistema de Impuestos</h3>
+
+                        <p>
+                            Sistema inmobiliario desarrollado en Java.
+                        </p>
+
+                        <button
+                        class="boton boton-detalles"
+                        data-bs-toggle="modal"
+                        data-bs-target="#modalImpuestos">
+
+                            Ver detalles
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselProjects"
+        data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <button class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselProjects"
+        data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        MODAL CINE
+========================= -->
+<div class="modal fade" id="modalCine" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content custom-modal">
+
+            <!-- HEADER -->
+            <div class="modal-header">
+
+                <h2>
+                    Sistema de Venta de Entradas
+                </h2>
+
+                <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <!-- BODY -->
+            <div class="modal-body">
+
+                <!-- DESCRIPCIÓN -->
+                <p class="descripcion-modal">
+
+                    Proyecto académico desarrollado en Java orientado
+                    a la gestión y administración de entradas de cine,
+                    aplicando programación orientada a objetos,
+                    validaciones y estructuras organizadas.
+
+                </p>
+
+                <!-- TAGS -->
+                <div class="tags">
+
+                    <span>Java</span>
+
+                    <span>POO</span>
+
+                    <span>NetBeans</span>
+
+                    <span>CRUD</span>
+
+                    <span>Lógica</span>
+
+                </div>
+
+                <!-- GRID INFO -->
+                <div class="info-proyecto">
+
+                    <div class="info-box">
+
+                        <h5>Duración</h5>
+
+                        <p>2 semanas</p>
+
+                    </div>
+
+                    <div class="info-box">
+
+                        <h5>Dificultad</h5>
+
+                        <p>Intermedia</p>
+
+                    </div>
+
+                    <div class="info-box">
+
+                        <h5>Tipo</h5>
+
+                        <p>Académico</p>
+
+                    </div>
+
+                </div>
+
+                <!-- FUNCIONES -->
+                <h4>Funciones Principales</h4>
+
+                <ul>
+
+                    <li>Registro de películas</li>
+
+                    <li>Gestión de clientes</li>
+
+                    <li>Reserva de asientos</li>
+
+                    <li>Cálculo automático de precios</li>
+
+                    <li>Validación de datos</li>
+
+                    <li>Control de entradas vendidas</li>
+
+                </ul>
+
+                <!-- APRENDIZAJES -->
+                <h4>Aprendizajes</h4>
+
+                <p>
+
+                    Este proyecto me permitió fortalecer la lógica
+                    de programación, modularización de clases,
+                    encapsulamiento y manejo de estructuras
+                    organizadas aplicando principios de
+                    programación orientada a objetos.
+
+                </p>
+
+                <!-- RESULTADO -->
+                <h4>Resultado</h4>
+
+                <p>
+
+                    Se obtuvo un sistema funcional capaz de simular
+                    el proceso de venta de entradas y organización
+                    de información dentro de un entorno de cine.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+        MODAL PORTAFOLIO
+========================= -->
+<div class="modal fade" id="modalPortafolio" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content custom-modal">
+
+            <div class="modal-header">
+
+                <h2>Portafolio Web</h2>
+
+                <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    Desarrollo de un portafolio web moderno y responsive
+                    enfocado en diseño UI/UX, efectos visuales y experiencia
+                    interactiva para mostrar proyectos y habilidades.
+                </p>
+
+                <h4>Tecnologías</h4>
+
+                <div class="tags">
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Bootstrap</span>
+                    <span>AOS</span>
+
+                </div>
+
+                <h4>Características</h4>
+
+                <ul>
+
+                    <li>Diseño responsive adaptable</li>
+
+                    <li>Animaciones con AOS</li>
+
+                    <li>Glassmorphism y efectos glow</li>
+
+                    <li>Carrusel de proyectos</li>
+
+                    <li>Modals interactivos</li>
+
+                    <li>Paleta moderna estilo futurista</li>
+
+                </ul>
+
+                <h4>Aprendizajes</h4>
+
+                <p>
+                    Fortalecí habilidades en desarrollo frontend,
+                    diseño visual moderno, responsive design y
+                    organización de interfaces profesionales.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+        MODAL IMPUESTOS
+========================= -->
+<div class="modal fade" id="modalImpuestos" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content custom-modal">
+
+            <div class="modal-header">
+
+                <h2>Sistema de Impuestos</h2>
+
+                <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    Sistema inmobiliario desarrollado en Java para
+                    la administración y cálculo de impuestos,
+                    utilizando programación orientada a objetos
+                    y validación de datos.
+                </p>
+
+                <h4>Tecnologías</h4>
+
+                <div class="tags">
+
+                    <span>Java</span>
+                    <span>POO</span>
+                    <span>NetBeans</span>
+                    <span>MySQL</span>
+
+                </div>
+
+                <h4>Funciones</h4>
+
+                <ul>
+
+                    <li>Registro de propiedades</li>
+
+                    <li>Cálculo automático de impuestos</li>
+
+                    <li>Gestión de usuarios</li>
+
+                    <li>Validaciones de formularios</li>
+
+                    <li>Organización de datos</li>
+
+                </ul>
+
+                <h4>Aprendizajes</h4>
+
+                <p>
+                    Mejoré la lógica de programación,
+                    modularización de sistemas y estructura
+                    de proyectos más complejos orientados
+                    a gestión de información.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+        CONTACTO
+========================= -->
+<section id="contacto" class="contenedor seccion" data-aos="zoom-out">
+
+    <h2 class="titulo">
+        <i class="fa-regular fa-handshake"></i>
+        Contacto
+    </h2>
+
+    <div class="contacto tarjeta">
+
+        <div class="contacto-info">
+
+            <div class="redes">
+
+                <a href="https://github.com/matitocrack56">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.instagram.com/matthew_la56/">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/profile.php?id=61579463423044">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+            </div>
+
+            <img class="contacto-imagen"
+            src="multimedia/contactoImagen.png"
+            alt="Contacto">
+
+        </div>
+
+        <div class="contacto-formulario">
+
+            <form>
+
+                <input type="text" placeholder="Nombre">
+
+                <input type="email" placeholder="Correo">
+
+                <textarea rows="5"
+                placeholder="Escribe tu mensaje"></textarea>
+
+                <button class="boton">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 | Matthew Loayza Acosta</p>
+</footer>
+
+<!-- BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init({
+        duration:1000,
+        once:true
+    });
+</script>
+
+</body>
+</html>
